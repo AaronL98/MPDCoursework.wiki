@@ -5,3 +5,6 @@ app/src/main/res/values/map_api.xml
 
 Find the APK...
 app/build/outputs/apk/debug/app-debug.apk
+
+Find the testing video...
+Lawson_Aaron_S1624910_Video.mp4
